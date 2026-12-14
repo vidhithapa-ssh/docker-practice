@@ -32,13 +32,14 @@ EXPOSE 80
 # - first-dockerapp = Image name.
 # - . = Current directory (build context).
 
+# ***** DOCKER on local machine*****
 #docker run -d --name local-website -p 5500:80 vidhithapa/docker-practice:latest
 #7c1609a2ca8c278fd61895889a5b80e519a8a9a24c5ae75a18c4513cb9d94465
 #1. Creates a container from your image.
 #2. Assigns it the name local-website.
 #3. Docker ps - checks if the container is running.
 
-# DOCKER On EC2
+# *****DOCKER On EC2*****
 # docker --version
 # docker pull vidhithapa/docker-practice:latest
 # docker run -d --name my-first-website -p 80:80 vidhithapa/first-dockerapp:latest
