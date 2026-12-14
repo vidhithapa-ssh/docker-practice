@@ -24,3 +24,10 @@ EXPOSE 80
 #   Load balancer->	Distributes requests across multiple backend servers
 #   SSL/TLS termination->	Handles HTTPS connections
 #Instead of installing and configuring Nginx manually on your computer, we can use an existing Nginx Docker image.
+
+#docker build -t first-dockerapp .
+# Here:
+# - build = Build an image.
+# - -t = Give your image a name/tag.
+# - first-dockerapp = Image name.
+# - . = Current directory (build context).
